@@ -31,4 +31,4 @@ streamlit run streamlit_app.py
 ```
 
 ## Made by
-MateenX Studio
+Muhammad Mateen
