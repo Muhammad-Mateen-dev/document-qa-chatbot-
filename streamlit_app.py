@@ -22,7 +22,7 @@ if "selected_index" not in st.session_state:
 # Sidebar with branding, instructions, and chat history
 with st.sidebar:
     st.header("🤖 Document Q&A Chatbot")
-    st.caption("Made by MateenX Studio")
+    st.caption("Made by Muhammad Mateen")
     st.divider()
     st.markdown("### How to use:")
     st.markdown("""
@@ -55,7 +55,7 @@ with st.sidebar:
 
 # Set the page title
 st.title("🤖 Document Q&A Chatbot")
-st.caption("Made by MateenX Studio")
+st.caption("Made by Muhammad Mateen")
 
 # File uploader widget
 uploaded_file = st.file_uploader("Upload a PDF document", type="pdf")
